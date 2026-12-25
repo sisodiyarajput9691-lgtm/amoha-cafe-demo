@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#110b07" />
+  <meta name="description" content="Amoha cafe and turf — Aesthetic cafe with a recreational turf on Banjali Bypass Rd, Ratlam. Handcrafted coffee, Italian &amp; Chinese cuisine, Schezwan Noodles, Honey Chilli Potato Crispy." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23110b07'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%23e9be80'%3EA%3C/text%3E%3C/svg%3E" />
+  <title>AMOHA — Cafe &amp; Turf · Ratlam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-title">AMOHA</div>
+    <div class="preloader-line"></div>
+    <div class="preloader-sub">Cafe &amp; Turf · Ratlam</div>
+  </div>
+
+  <!-- Sticky Header + Scroll Thread -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-name">AMOHA</span>
+        <span class="brand-sub">Cafe &amp; Turf</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#story">Story</a>
+        <a href="#signatures">Signatures</a>
+        <a href="#menu">Menu</a>
+        <a href="#turf">Turf</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="pill-btn" id="open-tray" type="button" aria-label="Open order tray">
+          <span>Tray</span>
+          <span class="tray-badge" id="tray-count">0</span>
+        </button>
+        <button class="pill-btn solid hide-xs magnetic" id="open-book-top" type="button">Reserve</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu">≡</button>
+      </div>
+    </div>
+    <div class="scroll-thread" id="scroll-thread" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="mobile-close" id="mobile-close" type="button" aria-label="Close menu">×</button>
+    <a href="#story">Story</a>
+    <a href="#signatures">Signatures</a>
+    <a href="#menu">Full Menu</a>
+    <a href="#turf">Turf Hub</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit Ratlam</a>
+    <button class="btn btn-amber" id="mobile-book" type="button" style="margin-top:8px;">Reserve Table / Turf</button>
+  </div>
+
+  <main>
+    <!-- 01 HERO — Deep Espresso Noir + Upgraded Three.js Studio Espresso Cup -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker hero-fade">
+            <span class="status-chip" id="status-chip">
+              <span class="status-dot"></span>
+              <span id="status-text">Opens 2:00 PM</span>
+            </span>
+            <span class="rating-chip">★ 4.3 · 349 Google Reviews</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="mask-line"><span class="mask-word">Brewed <em>slow.</em></span></span>
+            <span class="mask-line"><span class="mask-word">Played late.</span></span>
+          </h1>
+
+          <p class="hero-desc hero-fade">
+            <strong>Amoha cafe and turf</strong> — an aesthetic specialty cafe paired with a floodlit recreational turf on
+            <strong>Banjali Bypass Rd, Ratlam</strong>, serving handcrafted coffee and international cuisine.
+          </p>
+
+          <div class="hero-actions hero-fade">
+            <a class="btn btn-amber magnetic" href="#menu">Explore Menu →</a>
+            <button class="btn btn-outline-light" id="hero-book-btn" type="button">Reserve Table / Turf</button>
+          </div>
+
+          <div class="holiday-line hero-fade">
+            ✦ Christmas Day might affect opening hours — please confirm before visiting.
+          </div>
+
+          <div class="hero-meta-bar hero-fade">
+            <div>
+              <strong>₹200–400</strong>
+              <span>Per person</span>
+            </div>
+            <div>
+              <strong>9:00 PM</strong>
+              <span>Peak hangout</span>
+            </div>
+            <div>
+              <strong>25m – 2h</strong>
+              <span>Typical visit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Studio 3D Stage with Interactive Camera Presets -->
+        <div class="hero-3d-frame">
+          <div class="stage-top-badge">
+            <span>Interactive 3D · Drag to rotate</span>
+            <span>Amoha Roastery</span>
+          </div>
+          <div id="hero-3d-stage" aria-label="Interactive 3D porcelain cup with rosetta latte art, engraved marble plinth, brass spoon, chocolate square, and floating roasted coffee beans"></div>
+          <div class="stage-bar">
+            <div class="cam-pills" role="group" aria-label="3D camera angles">
+              <button class="cam-btn active" type="button" data-cam="studio">Studio</button>
+              <button class="cam-btn" type="button" data-cam="top">Latte Art</button>
+              <button class="cam-btn" type="button" data-cam="macro">Macro</button>
+            </div>
+            <button class="stage-reset" id="reset-cup-btn" type="button">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Schezwan Noodles <i>✦</i></span>
+        <span>Honey Chilli Potato Crispy <i>✦</i></span>
+        <span>Handcrafted Espresso <i>✦</i></span>
+        <span>Cold Coffee with Brownie <i>✦</i></span>
+        <span>Loaded Margherita Pizza <i>✦</i></span>
+        <span>Virgin Mojito <i>✦</i></span>
+        <span>Recreational Turf Arena <i>✦</i></span>
+        <span>Banjali Bypass Rd, Ratlam <i>✦</i></span>
+        <span>Schezwan Noodles <i>✦</i></span>
+        <span>Honey Chilli Potato Crispy <i>✦</i></span>
+        <span>Handcrafted Espresso <i>✦</i></span>
+        <span>Cold Coffee with Brownie <i>✦</i></span>
+        <span>Loaded Margherita Pizza <i>✦</i></span>
+        <span>Virgin Mojito <i>✦</i></span>
+        <span>Recreational Turf Arena <i>✦</i></span>
+        <span>Banjali Bypass Rd, Ratlam <i>✦</i></span>
+      </div>
+    </div>
+
+    <!-- 02 STORY, POPULAR TIMES & CURATED PAIRINGS — Warm Linen Cream -->
+    <section class="band theme-cream" id="story">
+      <div class="kinetic-word" data-parallax-x="-120" aria-hidden="true">Espresso · Craft · Evening</div>
+      <div class="container">
+        <div class="story-grid">
+          <div class="photo-frame js-reveal">
+            <img src="assets/coffee-table.jpg" alt="Friends toasting handcrafted rosetta lattes and iced coffee on warm wood table" loading="lazy" />
+          </div>
+
+          <div class="js-reveal">
+            <span class="eyebrow dark">01 · The Experience</span>
+            <h2 class="display-h2">A calm cup by dusk, <em>turf lights</em> by night.</h2>
+            <p class="lead">
+              Designed as Ratlam’s go-to meeting point, Amoha pairs slow-crafted coffees, authentic Italian plates, and bold Indo-Chinese wok bowls with a recreational turf built for unhurried evenings.
+            </p>
+
+            <div class="story-stats">
+              <div>
+                <strong><span class="count-num" data-count="4.3" data-decimals="1">4.3</span>★</strong>
+                <span><span class="count-num" data-count="349">349</span> reviews</span>
+              </div>
+              <div>
+                <strong><span class="count-num" data-count="23">23</span></strong>
+                <span>Menu categories</span>
+              </div>
+              <div>
+                <strong><span class="count-num" data-count="102">102</span></strong>
+                <span>Handcrafted items</span>
+              </div>
+            </div>
+
+            <div class="times-panel">
+              <div class="times-top">
+                <strong>Popular times</strong>
+                <span>Opens 2 PM · 9 PM peak</span>
+              </div>
+              <div class="bars" id="times-bars"></div>
+              <p class="times-note" id="times-note">9:00 PM is usually a little busy — guests typically stay 25 min to 2 hr.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curated Pairings Row -->
+        <div class="pairings-wrap js-reveal">
+          <div class="pairings-head">
+            <h3>Curated Perfect Pairings</h3>
+            <span style="font-family:var(--mono);font-size:0.7rem;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.1em;">One-tap table starters</span>
+          </div>
+          <div class="pairings-grid" id="pairings-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 SIGNATURES — 8-Card Real HD Gallery + Lightbox Quick-View -->
+    <section class="band theme-roast" id="signatures">
+      <div class="kinetic-word" data-parallax-x="110" aria-hidden="true">Signatures · Kitchen · Brews</div>
+      <div class="container">
+        <div class="sig-head js-reveal">
+          <div>
+            <span class="eyebrow">02 · Signature Plates</span>
+            <h2 class="display-h2">Crafted to share, <em>hard to forget.</em></h2>
+          </div>
+          <a class="btn btn-outline-light btn-sm" href="#menu">View all 102 dishes →</a>
+        </div>
+
+        <div class="sig-grid" id="sig-grid"></div>
+
+        <!-- Official Crispy Highlight Callout -->
+        <div class="highlight-callout js-reveal">
+          <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+            <img src="assets/potato-fries.jpg" alt="Crispy seasoned potato starter served on a dark matte ceramic plate" style="width:82px;height:60px;object-fit:cover;border-radius:10px;" loading="lazy" />
+            <div>
+              <strong>Honey Chilli Potato (Crispy) · ₹240</strong><br />
+              <span>Official menu highlight — crispy potato tossed in a sweet, spicy honey-chilli glaze.</span>
+            </div>
+          </div>
+          <button class="btn btn-amber btn-sm magnetic" type="button" data-add="Honey Chilli Potato (Crispy)" data-price="240">+ Add to Tray</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 FULL INTERACTIVE PRINT-STYLE MENU — Warm Linen Cream -->
+    <section class="band theme-cream" id="menu">
+      <div class="kinetic-word" data-parallax-x="-100" aria-hidden="true">Menu · Twenty-Three Chapters</div>
+      <div class="container">
+        <div class="js-reveal">
+          <span class="eyebrow dark">03 · Complete Menu</span>
+          <h2 class="display-h2">Every pour &amp; plate, <em>curated.</em></h2>
+          <p class="lead">
+            All 23 categories provided directly by Amoha cafe and turf — browse by craving, search instantly, or reveal all 102 dishes at once.
+          </p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="menu-search-box">
+            <input id="menu-search" type="search" placeholder="Search coffee, pizza, maggi, schezwan, paneer…" autocomplete="off" />
+            <button class="clear-q" id="clear-search" type="button" aria-label="Clear search">×</button>
+          </div>
+          <div class="price-seg" role="group" aria-label="Filter by price">
+            <button class="p-chip active" type="button" data-price="all">All ₹</button>
+            <button class="p-chip" type="button" data-price="under150">Under ₹150</button>
+            <button class="p-chip" type="button" data-price="mid">₹150–260</button>
+            <button class="p-chip" type="button" data-price="above260">₹260+</button>
+          </div>
+        </div>
+
+        <div class="cat-strip" id="cat-strip" role="tablist" aria-label="Menu categories"></div>
+
+        <div class="menu-status-line">
+          <span id="menu-count">Showing highlights…</span>
+          <button class="p-chip" id="show-all-btn" type="button">Show all 102 dishes</button>
+        </div>
+
+        <div id="menu-list"></div>
+      </div>
+    </section>
+
+    <!-- 05 RECREATIONAL TURF & SQUAD BUILDER -->
+    <section class="band theme-turf" id="turf">
+      <div class="kinetic-word" data-parallax-x="95" aria-hidden="true">Twilight · Turf · Squad</div>
+      <div class="container turf-grid">
+        <div class="turf-photo-wrap js-reveal">
+          <img src="assets/turf-night.jpg" alt="Floodlit green recreational turf arena under evening lights" loading="lazy" />
+          <div class="turf-tactical-badge" aria-hidden="true">
+            <svg width="34" height="22" viewBox="0 0 34 22" fill="none">
+              <rect x="1" y="1" width="32" height="20" rx="2" stroke="#85ad90" stroke-width="1.2" />
+              <line x1="17" y1="1" x2="17" y2="21" stroke="#85ad90" stroke-width="1" />
+              <circle cx="17" cy="11" r="4" stroke="#85ad90" stroke-width="1" />
+              <circle cx="17" cy="11" r="1.2" fill="#e9be80" />
+            </svg>
+            <span style="font-family:var(--mono);font-size:0.6rem;color:#dce8df;letter-spacing:0.1em;">NIGHT PLAY</span>
+          </div>
+          <div class="turf-overlay-label">
+            <strong>Evening Turf Sessions</strong>
+            <span>Banjali Bypass Rd · Ratlam</span>
+          </div>
+        </div>
+
+        <div class="js-reveal">
+          <span class="eyebrow sage">04 · Recreational Turf</span>
+          <h2 class="display-h2">Play hard. <em>Refuel together.</em></h2>
+          <p class="lead">
+            Pick your squad size and post-match craving — we’ll pair real Amoha dishes inside the ₹200–400/person range.
+          </p>
+
+          <div class="squad-box">
+            <span class="seg-label" style="margin-top:0;">Squad Size</span>
+            <div class="seg-btns" id="squad-btns">
+              <button class="seg-pill" type="button" data-squad="2">2 Friends</button>
+              <button class="seg-pill active" type="button" data-squad="4">4 Players</button>
+              <button class="seg-pill" type="button" data-squad="6">6 Squad</button>
+              <button class="seg-pill" type="button" data-squad="8">8+ Match</button>
+            </div>
+
+            <span class="seg-label">Table Mood</span>
+            <div class="seg-btns" id="vibe-btns">
+              <button class="seg-pill active" type="button" data-vibe="wok">Wok &amp; Coolers</button>
+              <button class="seg-pill" type="button" data-vibe="pizza">Pizza &amp; Cold Coffee</button>
+              <button class="seg-pill" type="button" data-vibe="sizzle">Sizzler Feast</button>
+            </div>
+
+            <ul class="combo-breakdown" id="combo-list"></ul>
+
+            <div class="combo-total-row">
+              <span class="big" id="combo-total">₹0</span>
+              <span class="sub" id="combo-pp">~₹0 / person</span>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button class="btn btn-amber btn-sm magnetic" id="add-combo-btn" type="button" style="flex:1;">Add Combo to Tray</button>
+              <button class="btn btn-sage btn-sm" id="turf-book-btn" type="button">Reserve Pass</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 REVIEWS — Warm Linen Cream -->
+    <section class="band theme-cream" id="reviews">
+      <div class="container">
+        <div class="reviews-head js-reveal">
+          <div>
+            <span class="eyebrow dark">05 · Guest Voices</span>
+            <h2 class="display-h2">Loved for its <em>vibe &amp; flavor.</em></h2>
+          </div>
+          <div class="score-lockup">
+            <span class="score-num count-num" data-count="4.3" data-decimals="1">4.3</span>
+            <div class="score-meta">
+              <strong>★★★★☆</strong>
+              <span>349 Google Reviews · ₹200–400 avg</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quotes-grid">
+          <article class="quote-col js-reveal">
+            <blockquote>“Good food/ Good ambience / Good service / Good vibes .”</blockquote>
+            <footer>
+              <strong>Google Reviewer</strong>
+              <span>Atmosphere &amp; Hospitality</span>
+            </footer>
+          </article>
+
+          <article class="quote-col js-reveal">
+            <blockquote>“Loved the vibe, great coffee, and super friendly staff.”</blockquote>
+            <footer>
+              <strong>Google Reviewer</strong>
+              <span>Coffee &amp; Service</span>
+            </footer>
+          </article>
+
+          <article class="quote-col js-reveal">
+            <blockquote>“Delicious pasta, pizza, and coffee with authentic Italian and Chinese options, in a beautiful aesthetic ambiance.”</blockquote>
+            <footer>
+              <strong>Google Review Summary</strong>
+              <span>4.3★ · 349 Reviews</span>
+            </footer>
+          </article>
+        </div>
+
+        <p style="margin-top:28px;font-size:0.86rem;color:var(--ink-muted);">
+          Note: Everything is cooked fresh to order, so evenings around 9 PM can run a little lively — plan for a relaxed 25 min to 2 hr hangout.
+        </p>
+      </div>
+    </section>
+
+    <!-- 07 VISIT — Deep Espresso Noir -->
+    <section class="band theme-espresso" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card js-reveal">
+          <span class="eyebrow">06 · Visit Ratlam</span>
+          <h2 class="display-h2" style="margin-bottom:18px;">Find us on <em>Banjali Bypass.</em></h2>
+
+          <div class="v-row">
+            <small>Address</small>
+            <p>Banjali Bypass Rd, Ratlam, Madhya Pradesh 457001</p>
+          </div>
+          <div class="v-row">
+            <small>Hours</small>
+            <p>Opens daily at 2:00 PM · Peak rush around 9:00 PM</p>
+            <span>Christmas Day might affect these hours — please check ahead.</span>
+          </div>
+          <div class="v-row">
+            <small>Average Spend &amp; Stay</small>
+            <p>₹200–400 per person (14 reports) · 25 min to 2 hr visits</p>
+          </div>
+
+          <div class="visit-btns">
+            <a class="btn btn-amber btn-sm magnetic" id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Amoha+cafe+and+turf+Banjali+Bypass+Rd+Ratlam+Madhya+Pradesh+457001" target="_blank" rel="noopener noreferrer">Open Maps ↗</a>
+            <button class="btn btn-outline-light btn-sm" id="copy-addr-btn" type="button">Copy Address</button>
+            <button class="btn btn-outline-light btn-sm" id="share-btn" type="button">Share</button>
+            <button class="btn btn-outline-light btn-sm" id="visit-book-btn" type="button">Reserve Pass</button>
+          </div>
+        </div>
+
+        <div class="map-frame js-reveal">
+          <svg viewBox="0 0 540 380" fill="none" aria-label="Stylized locator map for Amoha cafe and turf on Banjali Bypass Rd, Ratlam">
+            <rect width="540" height="380" fill="#160f0a" />
+            <g stroke="rgba(233,190,128,0.08)" stroke-width="1">
+              <path d="M0 64H540M0 128H540M0 192H540M0 256H540M0 320H540" />
+              <path d="M68 0V380M136 0V380M204 0V380M272 0V380M340 0V380M408 0V380M476 0V380" />
+            </g>
+            <path d="M-20 278C120 236 196 198 272 190C360 180 438 140 560 98" stroke="#2f2116" stroke-width="28" stroke-linecap="round" />
+            <path d="M-20 278C120 236 196 198 272 190C360 180 438 140 560 98" stroke="#c98a42" stroke-width="1.8" stroke-dasharray="9 9" opacity="0.7" />
+            <path d="M188 0C205 110 235 198 286 380" stroke="#241911" stroke-width="16" />
+            <text x="64" y="232" fill="rgba(244,237,227,0.55)" font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="2">BANJALI BYPASS RD</text>
+            <text x="352" y="96" fill="rgba(233,190,128,0.65)" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2">RATLAM · 457001</text>
+            <circle class="radar-wave" cx="272" cy="190" r="34" stroke="#e9be80" stroke-width="1.4" />
+            <circle cx="272" cy="190" r="56" stroke="rgba(233,190,128,0.22)" stroke-width="1" stroke-dasharray="4 6" />
+            <circle cx="272" cy="190" r="22" fill="rgba(201,138,66,0.22)" stroke="#e9be80" stroke-width="1.8" />
+            <circle cx="272" cy="190" r="7" fill="#e9be80" />
+            <rect x="196" y="130" width="152" height="32" rx="16" fill="#110b07" stroke="#c98a42" stroke-width="1.2" />
+            <text x="272" y="150" text-anchor="middle" fill="#f5eee3" font-family="Cormorant Garamond, serif" font-weight="600" font-size="14" letter-spacing="2">AMOHA</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bar">
+        <div>
+          <strong style="font-family:var(--serif);font-size:1.45rem;letter-spacing:0.14em;color:var(--cream);">AMOHA</strong>
+          <p style="font-size:0.84rem;color:var(--ink-light-muted);margin-top:4px;">Banjali Bypass Rd, Ratlam, Madhya Pradesh 457001</p>
+        </div>
+        <div class="footer-links">
+          <a href="#story">Story</a>
+          <a href="#signatures">Signatures</a>
+          <a href="#menu">Menu</a>
+          <a href="#turf">Turf</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit</a>
+          <a href="#home">Top ↑</a>
+        </div>
+      </div>
+      <div class="footer-giant" aria-hidden="true">AMOHA</div>
+      <div class="footer-bottom">
+        <span>© <span id="yr">2026</span> Amoha cafe and turf · Ratlam</span>
+        <span>Built with Three.js &amp; GSAP</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick-Tray Bar -->
+  <div class="quick-tray-bar" id="quick-tray-bar" aria-live="polite">
+    <span id="quick-tray-text">0 items · ₹0</span>
+    <button class="btn btn-amber btn-sm" id="quick-tray-open" type="button" style="padding:7px 14px;">View Tray →</button>
+  </div>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Order Tray Drawer -->
+  <aside class="tray-drawer" id="tray-drawer" aria-hidden="true" aria-label="Order tray">
+    <div class="drawer-head">
+      <h3>Your Tray</h3>
+      <button class="x-btn" id="close-tray" type="button" aria-label="Close tray">×</button>
+    </div>
+    <div class="drawer-body" id="tray-list"></div>
+    <div class="drawer-foot">
+      <div class="summary-line">
+        <span>Subtotal (<span id="tray-qty">0</span> items)</span>
+        <strong id="tray-total" style="font-size:1.05rem;">₹0</strong>
+      </div>
+      <div class="summary-line">
+        <span>Split for
+          <select id="split-sel" aria-label="Split people" style="background:var(--paper);color:var(--ink-dark);border:1px solid rgba(26,17,11,0.22);border-radius:6px;padding:2px 6px;">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="4">4</option>
+            <option value="6">6</option>
+            <option value="8">8</option>
+          </select>
+          guests
+        </span>
+        <strong id="tray-pp">₹0 / person</strong>
+      </div>
+      <div id="tray-hint" style="font-size:0.74rem;color:var(--ink-muted);">Add items to estimate your visit.</div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn btn-ink btn-sm" id="copy-tray-btn" type="button" style="flex:1;">Copy Summary</button>
+        <button class="btn btn-amber btn-sm" id="attach-pass-btn" type="button" style="flex:1;">Attach to Pass</button>
+      </div>
+      <button class="row-add-btn" id="clear-tray-btn" type="button" style="width:100%;">Clear Tray</button>
+    </div>
+  </aside>
+
+  <!-- Dish Quick-View Lightbox Modal -->
+  <div class="modal" id="dish-modal" role="dialog" aria-modal="true" aria-labelledby="dish-modal-title" aria-hidden="true">
+    <div class="modal-head">
+      <h3 id="dish-modal-title">Dish Details</h3>
+      <button class="x-btn" id="close-dish" type="button" aria-label="Close dish preview">×</button>
+    </div>
+    <div class="modal-body" id="dish-modal-body"></div>
+  </div>
+
+  <!-- Reserve Modal -->
+  <div class="modal" id="book-modal" role="dialog" aria-modal="true" aria-labelledby="book-title" aria-hidden="true">
+    <div class="modal-head">
+      <h3 id="book-title">Reserve Table / Turf Pass</h3>
+      <button class="x-btn" id="close-book" type="button" aria-label="Close modal">×</button>
+    </div>
+    <div class="modal-body">
+      <form id="book-form">
+        <div class="f-grid">
+          <div class="field">
+            <label for="b-name">Your Name</label>
+            <input id="b-name" type="text" placeholder="e.g., Rohan Verma" required />
+          </div>
+          <div class="field">
+            <label for="b-guests">Guests</label>
+            <select id="b-guests">
+              <option value="2">2 Guests</option>
+              <option value="4" selected>4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8">8 Guests</option>
+              <option value="10">10+ Turf Squad</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="b-date">Date</label>
+            <input id="b-date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="b-slot">Time Slot</label>
+            <select id="b-slot">
+              <option value="2:00 PM">2:00 PM</option>
+              <option value="4:30 PM">4:30 PM</option>
+              <option value="6:30 PM">6:30 PM</option>
+              <option value="8:00 PM">8:00 PM</option>
+              <option value="9:00 PM" selected>9:00 PM (Peak)</option>
+              <option value="10:30 PM">10:30 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="field" style="margin-top:12px;">
+          <label for="b-exp">Experience</label>
+          <select id="b-exp">
+            <option value="Cafe Table">Cafe Table</option>
+            <option value="Turf Game">Recreational Turf Match</option>
+            <option value="Cafe + Turf Combo" selected>Cafe + Turf Combo</option>
+          </select>
+        </div>
+        <div class="field" style="margin-top:12px;">
+          <label for="b-note">Notes / Pre-order</label>
+          <textarea id="b-note" rows="2" placeholder="Seating preference, dishes to prep…"></textarea>
+        </div>
+        <button class="btn btn-amber" type="submit" style="width:100%;margin-top:16px;">Generate Pass Preview →</button>
+      </form>
+      <div id="pass-out" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <!-- Bundled Vendor Libraries (Three.js r128 + GSAP 3.12 + ScrollTrigger) -->
+  <script src="js/vendor/three.min.js"></script>
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+
+  <!-- Site Modules -->
+  <script src="js/menu-data.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
