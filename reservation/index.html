@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0908" />
+  <title>Table Reservations (Preview Pass) · Amoha Cafe &amp; Turf</title>
+  <meta name="description" content="Prepare a printable preview reservation pass for Amoha cafe and turf on Banjali Bypass Rd, Ratlam. Preview pass only — confirm directly with the cafe." />
+  <link rel="canonical" href="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/reservation/" />
+  <meta property="og:title" content="Table Reservations — Amoha Cafe &amp; Turf" />
+  <meta property="og:image" content="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/assets/celebration-table.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0908'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%23ebd0a0'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body data-page="reservation" data-root="../">
+  <div id="site-header-host"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg"><img src="../assets/celebration-table.jpg" alt="Evening cafe table seating" width="1200" height="800" /></div>
+      <div class="container">
+        <nav class="breadcrumb"><a href="../">Home</a><span>/</span><span>Table Reservations</span></nav>
+        <div class="demo-banner no-print" style="margin-bottom:14px;">PREVIEW PASS GENERATOR — NOT A LIVE CONFIRMED RESERVATION</div>
+        <h1 class="display-h1">Reserve your <em>evening table.</em></h1>
+        <p class="lead">Select guests, date, time (from 2 PM opening), seating preference, and notes to generate a printable preview pass with a demo reference ID.</p>
+      </div>
+    </section>
+
+    <section class="band band-cream">
+      <div class="container split-grid" style="align-items:start;">
+        <div class="studio-box no-print">
+          <form id="res-form">
+            <div class="f-grid">
+              <div class="field"><label for="res-name">Guest Name</label><input id="res-name" type="text" placeholder="e.g., Rohan Verma" required /></div>
+              <div class="field"><label for="res-guests">Guest Count</label>
+                <select id="res-guests">
+                  <option value="2">2 Guests</option>
+                  <option value="4" selected>4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests</option>
+                  <option value="10">10+ Group</option>
+                </select>
+              </div>
+              <div class="field"><label for="res-date">Date</label><input id="res-date" type="date" required /></div>
+              <div class="field"><label for="res-time">Time (Opens 2 PM)</label>
+                <select id="res-time">
+                  <option>2:00 PM</option><option>4:00 PM</option><option>6:00 PM</option>
+                  <option>7:30 PM</option><option selected>9:00 PM (Peak)</option><option>10:30 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="field" style="margin-top:12px;"><label for="res-seat">Seating Preference (subject to availability)</label>
+              <select id="res-seat">
+                <option>Indoor Aesthetic Lounge</option>
+                <option>Near Coffee Bar</option>
+                <option>Near Turf View</option>
+                <option>No Preference</option>
+              </select>
+            </div>
+            <div class="field" style="margin-top:12px;"><label for="res-note">Special Requests</label><textarea id="res-note" rows="3" placeholder="Birthday note, quiet corner, pre-ordered dishes…"></textarea></div>
+            <button class="btn btn-ink" type="submit" style="width:100%;margin-top:16px;">Generate Printable Preview Pass →</button>
+          </form>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="studio-box no-print">
+            <span class="eyebrow dark" style="margin-bottom:8px;">Live Reservation Summary</span>
+            <div class="pass-grid" style="border-color:var(--line-dark);">
+              <div><small style="color:var(--ink-dark-muted);">Guests</small><strong id="res-sum-guests">4 guests</strong></div>
+              <div><small style="color:var(--ink-dark-muted);">Date</small><strong id="res-sum-date">—</strong></div>
+              <div><small style="color:var(--ink-dark-muted);">Time</small><strong id="res-sum-time">9:00 PM (Peak)</strong></div>
+              <div><small style="color:var(--ink-dark-muted);">Preference</small><strong id="res-sum-seat">Indoor Aesthetic Lounge</strong></div>
+            </div>
+            <p style="font-size:0.8rem;color:var(--ink-dark-muted);margin-top:12px;">
+              Average visit lasts 25 min to 2 hr. Christmas Day might affect opening hours.
+            </p>
+          </div>
+          <div id="res-pass-out" style="display:none;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="../js/vendor/gsap.min.js"></script>
+  <script src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../js/menu-data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/motion.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/sitemap.xml

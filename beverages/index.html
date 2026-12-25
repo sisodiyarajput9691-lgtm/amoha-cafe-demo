@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0908" />
+  <title>Coffee &amp; Beverages — Espresso, Cold Coffee, Shakes &amp; Mocktails · Amoha</title>
+  <meta name="description" content="Explore all 25 handcrafted drinks at Amoha cafe and turf — Espresso, Cappuccino, Cold Coffee with Brownie, Iced Teas, thick Shakes, and refreshing Mocktails." />
+  <link rel="canonical" href="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/beverages/" />
+  <meta property="og:title" content="Coffee &amp; Beverages — Amoha Cafe &amp; Turf" />
+  <meta property="og:image" content="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/assets/cold-coffee.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0908'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%23ebd0a0'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body data-page="beverages" data-root="../">
+  <div id="site-header-host"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg"><img src="../assets/cold-coffee.jpg" alt="Chilled cold coffee swirling over ice" width="1000" height="667" /></div>
+      <div class="container">
+        <nav class="breadcrumb"><a href="../">Home</a><span>/</span><span>Coffee &amp; Beverages</span></nav>
+        <h1 class="display-h1">Handcrafted pours &amp; <em>chilled coolers.</em></h1>
+        <p class="lead">25 verified beverages spanning Hot Coffee, Cold Coffee, Iced Tea, Shakes, and post-turf Mocktails — pulled directly from the Amoha menu.</p>
+      </div>
+    </section>
+
+    <section class="band band-charcoal">
+      <div class="container">
+        <div style="margin-bottom:36px;" class="js-reveal">
+          <span class="eyebrow">Signature Pours</span>
+          <h2 class="display-h2">Most ordered from <em>the bar.</em></h2>
+        </div>
+        <div class="sig-grid cols-3" id="bev-featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="band band-cream">
+      <div class="container">
+        <div class="js-reveal">
+          <span class="eyebrow dark">Complete Beverage List</span>
+          <h2 class="display-h2">Every sip, <em>exact prices.</em></h2>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="menu-search-box">
+            <input id="menu-search" type="search" placeholder="Search cappuccino, mocha, mojito, oreo, iced tea…" autocomplete="off" />
+            <button class="clear-q" id="clear-search" type="button" aria-label="Clear search">×</button>
+          </div>
+          <div class="price-seg" role="group" aria-label="Filter by price">
+            <button class="p-chip active" type="button" data-price="all">All ₹</button>
+            <button class="p-chip" type="button" data-price="under150">Under ₹150</button>
+            <button class="p-chip" type="button" data-price="mid">₹150–260</button>
+          </div>
+        </div>
+
+        <div class="cat-strip" id="cat-strip" role="tablist" aria-label="Beverage categories"></div>
+        <div class="menu-status-line">
+          <span id="menu-count">Showing all beverages…</span>
+          <button class="p-chip" id="show-all-btn" type="button">Compact tabbed view</button>
+        </div>
+        <div id="menu-list"></div>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <div class="container cta-strip-inner">
+        <h2 class="display-h2" style="font-size:clamp(1.8rem,3.4vw,2.7rem);">Pair your drink with <em>something bold.</em></h2>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a class="btn btn-gold" href="../menu/">Full Food Menu →</a>
+          <a class="btn btn-outline-light" href="../order/">Order Online (Demo)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="../js/vendor/gsap.min.js"></script>
+  <script src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../js/menu-data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/motion.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

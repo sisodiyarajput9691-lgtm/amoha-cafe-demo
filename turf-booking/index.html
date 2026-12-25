@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0908" />
+  <title>Turf Booking (Demo) — Slots &amp; Food Combo Estimator · Amoha</title>
+  <meta name="description" content="Demo turf slot planner and verified food combo estimator for Amoha cafe and turf in Ratlam. Availability is for preview only." />
+  <link rel="canonical" href="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/turf-booking/" />
+  <meta property="og:title" content="Turf Booking (Demo) — Amoha Cafe &amp; Turf" />
+  <meta property="og:image" content="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/assets/turf-night.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0908'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%23ebd0a0'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body data-page="turf-booking" data-root="../">
+  <div id="site-header-host"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg"><img src="../assets/turf-night.jpg" alt="Turf arena night lighting" width="1400" height="933" /></div>
+      <div class="container">
+        <nav class="breadcrumb"><a href="../">Home</a><span>/</span><a href="../turf/">Turf</a><span>/</span><span>Turf Booking</span></nav>
+        <div class="demo-banner" style="margin-bottom:16px;">DEMO AVAILABILITY — NOT CONNECTED TO A LIVE BOOKING SYSTEM</div>
+        <h1 class="display-h1">Plan your <em>turf session.</em></h1>
+        <p class="lead">Select date, duration, team size, demo time slot, and verified food combo. Hourly turf rental fees are unverified online and confirmed directly at the venue.</p>
+      </div>
+    </section>
+
+    <section class="band band-forest">
+      <div class="container split-grid" style="align-items:start;">
+        <div class="studio-box">
+          <form id="tb-form">
+            <div class="f-grid">
+              <div class="field">
+                <label for="tb-name">Organizer Name</label>
+                <input id="tb-name" type="text" placeholder="e.g., Arjun Patel" required />
+              </div>
+              <div class="field">
+                <label for="tb-date">Match Date</label>
+                <input id="tb-date" type="date" required />
+              </div>
+            </div>
+
+            <span class="seg-label">Team Size</span>
+            <div class="seg-btns" id="tb-teams">
+              <button class="seg-pill" type="button" data-team="4">4 Players</button>
+              <button class="seg-pill active" type="button" data-team="6">6 Players</button>
+              <button class="seg-pill" type="button" data-team="8">8 Players</button>
+              <button class="seg-pill" type="button" data-team="10">10+ Players</button>
+            </div>
+
+            <span class="seg-label">Duration</span>
+            <div class="seg-btns" id="tb-durs">
+              <button class="seg-pill active" type="button" data-dur="1 hr">1 hr</button>
+              <button class="seg-pill" type="button" data-dur="1.5 hr">1.5 hr</button>
+              <button class="seg-pill" type="button" data-dur="2 hr">2 hr</button>
+            </div>
+
+            <span class="seg-label">Demo Time Slots (Availability Preview)</span>
+            <div class="slot-grid" id="tb-slots">
+              <button class="slot-btn" type="button" data-slot="2:30 PM">2:30 PM<span>DEMO OPEN</span></button>
+              <button class="slot-btn" type="button" data-slot="4:30 PM">4:30 PM<span>DEMO OPEN</span></button>
+              <button class="slot-btn" type="button" data-slot="6:00 PM">6:00 PM<span>DEMO OPEN</span></button>
+              <button class="slot-btn" type="button" data-slot="7:30 PM">7:30 PM<span>DEMO OPEN</span></button>
+              <button class="slot-btn active" type="button" data-slot="9:00 PM">9:00 PM<span>PEAK VIBE</span></button>
+              <button class="slot-btn" type="button" data-slot="10:30 PM">10:30 PM<span>DEMO OPEN</span></button>
+            </div>
+
+            <span class="seg-label">Optional Food Combo (Verified Menu Prices)</span>
+            <div class="seg-btns" id="tb-vibes">
+              <button class="seg-pill active" type="button" data-vibe="wok">Wok &amp; Coolers</button>
+              <button class="seg-pill" type="button" data-vibe="pizza">Pizza &amp; Cold Coffee</button>
+              <button class="seg-pill" type="button" data-vibe="sizzle">Sizzler Feast</button>
+            </div>
+
+            <button class="btn btn-gold" type="submit" style="width:100%;margin-top:24px;">Generate Demo Booking Reference →</button>
+          </form>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="studio-box">
+            <span class="eyebrow sage" style="margin-bottom:8px;">Booking Summary</span>
+            <p id="tb-slot-echo" style="font-family:var(--mono);font-size:0.74rem;color:var(--cream);">Selected date · 9:00 PM (1 hr) · 6 players</p>
+
+            <ul class="combo-list" id="tb-combo-list"></ul>
+
+            <div class="total-lockup">
+              <div>
+                <small style="display:block;font-family:var(--mono);font-size:0.6rem;text-transform:uppercase;color:var(--ink-light-dim);">Verified Food Combo Total</small>
+                <span class="big" id="tb-food-total">₹1,860</span>
+              </div>
+              <span style="font-family:var(--mono);font-size:0.7rem;color:var(--sage-soft);" id="tb-pp">~₹310 / player</span>
+            </div>
+
+            <p style="font-size:0.78rem;color:var(--ink-light-muted);margin-bottom:14px;">
+              Turf court fee: <strong>Confirm directly with Amoha</strong> (not listed online — never guessed here).
+            </p>
+            <button class="btn btn-outline-light btn-sm" id="tb-add-food-btn" type="button" style="width:100%;">+ Add Food Combo to Global Tray</button>
+          </div>
+
+          <div id="tb-confirm" style="display:none;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="../js/vendor/gsap.min.js"></script>
+  <script src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../js/menu-data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/motion.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

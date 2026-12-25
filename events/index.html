@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0908" />
+  <title>Events &amp; Celebrations — Gatherings Enquiry · Amoha Cafe &amp; Turf</title>
+  <meta name="description" content="Enquire about birthdays, anniversaries, group gatherings, and casual evenings at Amoha cafe and turf, Banjali Bypass Rd, Ratlam." />
+  <link rel="canonical" href="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/events/" />
+  <meta property="og:title" content="Events &amp; Celebrations — Amoha Cafe &amp; Turf" />
+  <meta property="og:image" content="https://sisodiyarajput9691-lgtm.github.io/amoha-cafe-demo/assets/dining-warm.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0908'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' fill='%23ebd0a0'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body data-page="events" data-root="../">
+  <div id="site-header-host"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg"><img src="../assets/dining-warm.jpg" alt="Candlelit evening celebration dining tables" width="1200" height="800" /></div>
+      <div class="container">
+        <nav class="breadcrumb"><a href="../">Home</a><span>/</span><span>Events &amp; Celebrations</span></nav>
+        <h1 class="display-h1">Celebrate evenings <em>worth remembering.</em></h1>
+        <p class="lead">Birthdays, anniversaries, squad nights, and group hangouts — prepare a demo event enquiry to share with Amoha cafe and turf.</p>
+      </div>
+    </section>
+
+    <section class="band band-charcoal">
+      <div class="container">
+        <div class="pillars-grid js-reveal">
+          <article class="pillar-card"><small>01</small><h3>Birthday Evenings</h3><p>Gather friends over pizzas, pasta, cold coffees, and Brownie with Icecream.</p></article>
+          <article class="pillar-card"><small>02</small><h3>Anniversaries</h3><p>Warm aesthetic cafe mood for unhurried dinners and specialty coffee.</p></article>
+          <article class="pillar-card"><small>03</small><h3>Group Gatherings</h3><p>Sharing Chinese Platters, Veg Sizzlers, fries, and chilled mocktails.</p></article>
+          <article class="pillar-card"><small>04</small><h3>Private Enquiries</h3><p>Custom seating, decor, and private booking availability must be confirmed at the venue.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-cream">
+      <div class="container split-grid" style="align-items:start;">
+        <div class="js-reveal">
+          <span class="eyebrow dark">Event Gallery Preview</span>
+          <h2 class="display-h2">Warm tables &amp; <em>good vibes.</em></h2>
+          <p class="lead" style="margin-bottom:24px;">Representative imagery reflecting Amoha’s aesthetic evening dining vibe. Confirm exact decor or private room policies directly with staff.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+            <div class="photo-frame"><img src="../assets/dining-warm.jpg" alt="Warm candlelit table setup" loading="lazy" /></div>
+            <div class="photo-frame"><img src="../assets/brownie.jpg" alt="Brownie with ice cream celebration dessert" loading="lazy" /></div>
+          </div>
+        </div>
+
+        <div class="studio-box js-reveal">
+          <span class="demo-banner light" style="margin-bottom:14px;">DEMO ENQUIRY FORM — NOT SUBMITTED ONLINE</span>
+          <h3 style="font-family:var(--serif);font-size:1.75rem;margin-bottom:14px;">Event Enquiry</h3>
+          <form id="ev-form">
+            <div class="f-grid">
+              <div class="field"><label for="ev-name">Your Name</label><input id="ev-name" type="text" placeholder="e.g., Meera Joshi" required /></div>
+              <div class="field"><label for="ev-guests">Guest Count</label><input id="ev-guests" type="number" min="2" max="120" value="10" required /></div>
+              <div class="field"><label for="ev-date">Preferred Date</label><input id="ev-date" type="date" required /></div>
+              <div class="field"><label for="ev-type">Event Type</label>
+                <select id="ev-type">
+                  <option>Birthday Celebration</option>
+                  <option>Anniversary Dinner</option>
+                  <option>Group Gathering</option>
+                  <option>Turf + Cafe Meetup</option>
+                </select>
+              </div>
+            </div>
+            <div class="field" style="margin-top:12px;"><label for="ev-notes">Preferred Dishes or Notes</label><textarea id="ev-notes" rows="3" placeholder="Tell us about timing, menu preferences, or seating…"></textarea></div>
+            <button class="btn btn-ink" type="submit" style="width:100%;margin-top:16px;">Prepare Demo Enquiry →</button>
+          </form>
+          <div id="ev-confirm" style="display:none;margin-top:16px;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="../js/vendor/gsap.min.js"></script>
+  <script src="../js/vendor/ScrollTrigger.min.js"></script>
+  <script src="../js/menu-data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/layout.js"></script>
+  <script src="../js/motion.js"></script>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

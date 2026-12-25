@@ -1,0 +1,108 @@
+/* AMOHA Design Tokens — Ultra Cinematic Luxury Hospitality */
+:root {
+  /* Core Obsidian & Champagne Gold Palette */
+  --obsidian: #0a0908;
+  --charcoal: #12100d;
+  --espresso: #17120e;
+  --velvet: #1e1813;
+  --forest-night: #0d1410;
+
+  /* Editorial Cream Surfaces */
+  --cream: #f4ede2;
+  --parchment: #e9dfd0;
+  --paper: #fcf8f2;
+
+  /* Typography Ink */
+  --ink-light: #f4ede2;
+  --ink-light-muted: #b7aa99;
+  --ink-light-dim: #8a7e70;
+  --ink-dark: #16110d;
+  --ink-dark-muted: #5d5044;
+
+  /* Refined Champagne Gold & Subtle Botanical Turf */
+  --gold: #cf9e57;
+  --gold-soft: #ebd0a0;
+  --gold-deep: #9b6f31;
+  --gold-glass: rgba(207, 158, 87, 0.12);
+  --sage: #385e43;
+  --sage-soft: #85ad90;
+
+  /* Hairlines & Surfaces */
+  --line-light: rgba(244, 237, 227, 0.12);
+  --line-gold: rgba(207, 158, 87, 0.28);
+  --line-dark: rgba(22, 17, 13, 0.12);
+  --glass-dark: rgba(16, 13, 10, 0.72);
+
+  /* Fonts */
+  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Motion */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --header-h: 72px;
+  --max-w: 1280px;
+  --gutter: clamp(18px, 4vw, 44px);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  background: var(--obsidian);
+  color: var(--ink-light);
+  font-family: var(--sans);
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--obsidian);
+  color: var(--ink-light);
+  line-height: 1.62;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+body.locked { overflow: hidden; }
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button, input, select, textarea { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 3px; }
+
+/* Custom Editorial Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--obsidian); }
+::-webkit-scrollbar-thumb { background: rgba(207, 158, 87, 0.45); border-radius: 99px; }
+
+/* Subtle Tactile Film Grain */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 380;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+.container {
+  width: min(var(--max-w), calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+}
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}

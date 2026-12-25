@@ -29,6 +29,8 @@
         preserveDrawingBuffer: true,
       });
     } catch {
+      const root = document.body?.dataset?.root || './';
+      container.innerHTML = `<img class="webgl-fallback" src="${root}assets/espresso-moody.jpg" alt="Handcrafted cappuccino with glossy latte art at Amoha cafe and turf" />`;
       return;
     }
 
